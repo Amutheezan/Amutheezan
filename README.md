@@ -1,7 +1,7 @@
 
 
 #### CONTACT
-📫: [asivagnanam@uh.edu](mailto:asivagnanam@uh.edu)
+📫: [amutheezan.siva@gmail.com](mailto:amutheezan.siva@gmail.com)
 
 #### Tech Stack:
 
