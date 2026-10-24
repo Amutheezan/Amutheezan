@@ -52,9 +52,11 @@
 
 #### WORK
 
-:computer:: Working as Post Doctoral Fellow in **University of Houston** (Nov 2025 - Present).
+:computer:: Working as Data Engineer in **Shell** (Oct 2026 - Present).
 
 #### PREVIOUS WORK
+
+:computer:: Worked as Post Doctoral Fellow in **University of Houston** under **Dr. Rakesh Verma** (Nov 2025 - Oct 2026).
 
 :computer:: Worked as Graduate Research Assistant in **Pennsylvania State University** under **Dr. Aron Laszka** (Aug 2022 - May 2025).
 
