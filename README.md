@@ -52,7 +52,7 @@
 
 #### WORK
 
-:computer:: Working as Data Engineer in **Shell** (Oct 2026 - Present).
+:computer:: Working as Artificial Intelligence Researcher in **Shell** (Oct 2026 - Present).
 
 #### PREVIOUS WORK
 
